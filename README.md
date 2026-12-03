@@ -20,6 +20,7 @@ A curated list of the best tools, apps, and resources for contractors and home s
 ### Estimating Only
 - [Joist](https://joist.com) — Estimating and invoicing. Free-$30/mo.
 - [Contractor+](https://contractorplus.app) — Estimates and invoices. Free-$29/mo.
+- [Billsmith](https://billsmith.app) — Free estimate and invoice maker in the browser, no account. iPhone app turns a quote into an invoice in one tap; free for unlimited quotes and 5 invoices, then monthly, yearly or pay once.
 
 ### Time Tracking
 - [Workyard](https://workyard.com) — Construction time tracking. $6-13/user/mo.
